@@ -1,6 +1,15 @@
-# Titanic Survival Prediction
+# Titanic Survival Prediction (Refactored)
 
-This notebook contains a supervised learning project using the Titanic dataset.
-It includes data exploration, preprocessing, model training, evaluation, cross-validation, and final predictions.
+This repository contains a refactored, production-ready Jupyter notebook `titanic_survival_prediction_refactored.ipynb` that:
 
-Submitted for certification.
+- Cleans and preprocesses the Kaggle Titanic dataset using sklearn Pipelines and ColumnTransformer
+- Performs EDA with clear plots
+- Trains a RandomForest model with cross-validation and evaluates results
+- Exports a `submission.csv` ready for Kaggle
+
+Branch: `refactor/professional-notebook`
+
+To run locally:
+1. Install requirements: `pip install -r requirements.txt`
+2. Place `train.csv` and `test.csv` in the repository root
+3. Open the notebook with Jupyter and run all cells
